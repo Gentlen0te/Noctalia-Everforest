@@ -506,12 +506,32 @@ input[type="range"] {
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55) !important;
 }
 
-[class*="Toastify__toast"] {
-  background: #363f47 !important;
+/* Notifications/toasts: one surface instead of a card-in-card.
+   The outer Toastify wrapper is only a positioning layer; the app's
+   BaseNotification card inside is the visible surface. */
+[class*="Toastify__toast-container"] [class*="Toastify__toast"] {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 16px !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  color: var(--nm-text) !important;
+}
+
+[class*="Toastify__toast-container"] [class*="BaseNotification_root"] {
+  background: rgba(54, 63, 71, 0.96) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
   color: var(--nm-text) !important;
   border: 1px solid rgba(122, 132, 120, 0.35) !important;
-  border-radius: 14px !important;
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.42) !important;
+}
+
+/* In the fullscreen player the toast container sits 24px from the bottom,
+   right on top of the 80px player bar — lift it above the controls. */
+[class*="Toastify__toast-container"][class*="FullscreenPlayerDesktop_notification"] {
+  bottom: 96px !important;
 }
 
 /* Inputs */
