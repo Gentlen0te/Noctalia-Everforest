@@ -351,6 +351,13 @@ main,
   background-color: transparent !important;
 }
 
+/* The app's root layer under the rounded bar is square, so its sharp dark
+   corner peeked out behind the bar's rounded top corners. Round only the top
+   corners of the root to match the bar — nothing else is changed. */
+[class*="PlayerBarDesktopWithBackgroundProgressBar_root"] {
+  border-radius: 16px 16px 0 0 !important;
+}
+
 [class*="VibePlayerBar_root"] {
   background: transparent !important;
   background-image: none !important;
