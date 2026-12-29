@@ -351,25 +351,6 @@ main,
   background-color: transparent !important;
 }
 
-/* The bar sits flush with the window edges. Its top corners are rounded (16px),
-   while the bottom corners must stay square so niri's own 20px window corner
-   clips them — otherwise the bar's arc showed as a second curve sunk under the
-   window frame. The root gets the same shape so its dark layer and glow match. */
-[class*="PlayerBarDesktopWithBackgroundProgressBar_root"],
-[class*="PlayerBarDesktopWithBackgroundProgressBar_playerBar"],
-[class*="PlayerBarDesktopWithBackgroundProgressBar_player__"],
-[class*="PlayerBarDesktopWithBackgroundProgressBar_triggerModal"],
-[class*="PlayerBarDesktopWithBackgroundProgressBar_root"] [class*="ChangeTimecodeBackground_backgroundProgressbar"] {
-  border-radius: 16px 16px 0 0 !important;
-}
-
-/* The bar is flush with the window edges; its own 1px frame ran into the
-   window's rounded clip and drew a second arc inside the (especially inactive)
-   window border. Keep the frame off the bar; the window border is the frame. */
-[class*="PlayerBarDesktopWithBackgroundProgressBar_player__"] {
-  border-color: transparent !important;
-}
-
 [class*="VibePlayerBar_root"] {
   background: transparent !important;
   background-image: none !important;
