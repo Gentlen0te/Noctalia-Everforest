@@ -379,6 +379,18 @@ main,
   background: transparent !important;
 }
 
+/* Progress line + knob live at the very top of the bar and the knob sticks out
+   above it, so the rounded/clipped bar cut it in half. Inset the whole track
+   block so the knob and the fill are fully inside the panel. */
+[class*="PlayerBarDesktopWithBackgroundProgressBar_root"] [class*="ChangeTimecodeBackground_root"] {
+  position: relative !important;
+  margin: 6px 14px 0 !important;
+}
+
+[class*="PlayerBarDesktopWithBackgroundProgressBar_root"] [class*="ChangeTimecodeBackground_progressbar"] {
+  border-radius: 999px !important;
+}
+
 [class*="VibePlayerBar_root"] {
   background: transparent !important;
   background-image: none !important;
