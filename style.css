@@ -363,6 +363,13 @@ main,
   border-radius: 16px 16px 0 0 !important;
 }
 
+/* The bar is flush with the window edges; its own 1px frame ran into the
+   window's rounded clip and drew a second arc inside the (especially inactive)
+   window border. Keep the frame off the bar; the window border is the frame. */
+[class*="PlayerBarDesktopWithBackgroundProgressBar_player__"] {
+  border-color: transparent !important;
+}
+
 [class*="VibePlayerBar_root"] {
   background: transparent !important;
   background-image: none !important;
