@@ -358,7 +358,8 @@ main,
 [class*="PlayerBarDesktopWithBackgroundProgressBar_root"],
 [class*="PlayerBarDesktopWithBackgroundProgressBar_playerBar"],
 [class*="PlayerBarDesktopWithBackgroundProgressBar_player__"],
-[class*="PlayerBarDesktopWithBackgroundProgressBar_triggerModal"] {
+[class*="PlayerBarDesktopWithBackgroundProgressBar_triggerModal"],
+[class*="PlayerBarDesktopWithBackgroundProgressBar_root"] [class*="ChangeTimecodeBackground_backgroundProgressbar"] {
   border-radius: 16px 16px 0 0 !important;
 }
 
