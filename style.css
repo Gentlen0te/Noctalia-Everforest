@@ -351,46 +351,6 @@ main,
   background-color: transparent !important;
 }
 
-/* Bottom player bar with the cover-coloured background progress. The app sets
-   inline border-radius: 0, a square translucent background and a cover-tinted
-   glow on the root, which peeked out as dark square corners behind the rounded
-   bar. Flatten those and use the same glass surface as the rest of the theme. */
-[class*="PlayerBarDesktopWithBackgroundProgressBar_root"] {
-  --player-average-color-background: #232a2e !important;
-  background: rgba(45, 53, 59, 0.78) !important;
-  backdrop-filter: blur(18px) saturate(125%) !important;
-  -webkit-backdrop-filter: blur(18px) saturate(125%) !important;
-  border: 1px solid rgba(122, 132, 120, 0.32) !important;
-  border-radius: 18px !important;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32) !important;
-  overflow: hidden !important;
-}
-
-[class*="PlayerBarDesktopWithBackgroundProgressBar_playerBar"] {
-  border-radius: 18px !important;
-}
-
-[class*="PlayerBarDesktopWithBackgroundProgressBar_player__"] {
-  border-color: transparent !important;
-  border-radius: 18px !important;
-}
-
-[class*="PlayerBarDesktopWithBackgroundProgressBar_root"] [class*="ChangeTimecodeBackground_backgroundProgressbar"]::before {
-  background: transparent !important;
-}
-
-/* Progress line + knob live at the very top of the bar and the knob sticks out
-   above it, so the rounded/clipped bar cut it in half. Inset the whole track
-   block so the knob and the fill are fully inside the panel. */
-[class*="PlayerBarDesktopWithBackgroundProgressBar_root"] [class*="ChangeTimecodeBackground_root"] {
-  position: relative !important;
-  margin: 6px 14px 0 !important;
-}
-
-[class*="PlayerBarDesktopWithBackgroundProgressBar_root"] [class*="ChangeTimecodeBackground_progressbar"] {
-  border-radius: 999px !important;
-}
-
 [class*="VibePlayerBar_root"] {
   background: transparent !important;
   background-image: none !important;
