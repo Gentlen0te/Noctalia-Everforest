@@ -344,6 +344,13 @@ main,
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32) !important;
 }
 
+/* Cover hover overlay in the player bar. The app paints it with the "header"
+   colour and a 14px radius, so its dark square peeked out behind the rounded
+   cover on hover — keep the overlay transparent. */
+[class*="PlayerBarDesktop"] [class*="FullscreenPlayerDesktopButton_root"] {
+  background-color: transparent !important;
+}
+
 [class*="VibePlayerBar_root"] {
   background: transparent !important;
   background-image: none !important;
